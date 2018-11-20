@@ -4,6 +4,7 @@
 https://www.gitkraken.com 접속 후 해당 OS에 맞는 버전을 다운로드합니다.
 다운로드가 완료되면 실행 시킨 다음 github 아이디로 회원가입합니다.
 
+
 ## 2. Github 저장소 연동시키기!
 ![](https://user-images.githubusercontent.com/38457396/48755092-76335700-ecd7-11e8-8c41-0ad144b3a199.png)
 
@@ -13,5 +14,14 @@ https://www.gitkraken.com 접속 후 해당 OS에 맞는 버전을 다운로드�
 
 Authentication 탭 클릭 > Github.com 클릭 > Connect to Github 버튼 클릭 > 링크 이동 후 Success! 나오면 연동 완료 (SSH key는 필요에 따라 새로 생성하거나 기존키 사용)
 
+
 ## 3. 저장소(repository) 관리하기
+![](https://user-images.githubusercontent.com/38457396/48755663-73d1fc80-ecd9-11e8-8bf8-f249a876f5a4.png)
+
+* Open: Local에 있는 저장소를 연결합니다.
+* Clone: Github에서 클론하여 연결합니다. 
+* Init: Local이나 Github에 새로운 저장소를 만들고 연결합니다.
+
+
+## 4. 저장소(repository) clone 하기
 
