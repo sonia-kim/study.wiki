@@ -24,4 +24,6 @@ Authentication 탭 클릭 > Github.com 클릭 > Connect to Github 버튼 클릭 
 
 
 ## 4. 저장소(repository) clone 하기
+![](https://user-images.githubusercontent.com/38457396/48814256-7b4ae180-ed7d-11e8-9606-cca7c291c768.png)
 
+Github에서 클론 받을 프로젝트 url 복사 > Clone 탭 클릭 > 클론받을 디렉토리 선택 > 복사한 url 입력 > clone the repo! 클릭
